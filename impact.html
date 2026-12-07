@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Impact & Verification Ledger — LERO Systems / Consulting</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--bg:#07111f;--surface:#0d1b2e;--border:#1e3554;--text:#e6eef8;--muted:#8ea5c2;--accent:#38bdf8}
+*{box-sizing:border-box}body{margin:0;font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+h1,h2{font-family:'Space Grotesk',sans-serif;margin:0 0 .5rem}.mono{font-family:'JetBrains Mono',monospace}
+nav{position:sticky;top:0;z-index:20;background:rgba(7,17,31,.94);border-bottom:1px solid var(--border);padding:.85rem 1.4rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500;margin-left:1rem}nav a:hover,nav a.active{color:var(--text)}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--text);margin:0}.cta{background:#0ea5e9;color:#04101d!important;padding:.45rem .85rem;border-radius:6px;font-weight:600}
+main{max-width:1060px;margin:0 auto;padding:1.8rem 1.4rem}.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.25rem;margin-bottom:1.1rem}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:.65rem;border-bottom:1px solid var(--border)}th{color:var(--muted);font-size:.75rem;text-transform:uppercase}
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:.71rem;font-weight:600;text-transform:uppercase}
+.b-simulated{background:rgba(245,158,11,.15);color:#fcd34d;border:1px solid rgba(245,158,11,.4)}
+.b-estimated{background:rgba(56,189,248,.15);color:#7dd3fc;border:1px solid rgba(56,189,248,.4)}
+.b-measured{background:rgba(16,185,129,.15);color:#6ee7b7;border:1px solid rgba(16,185,129,.4)}
+a.link{color:var(--accent);text-decoration:none}footer{border-top:1px solid var(--border);padding:1.4rem;text-align:center;color:var(--muted);font-size:.84rem}
+</style></head><body>
+<nav><a class="brand" href="index.html">LERO</a><div><a href="index.html#services">Services</a><a href="index.html#work">Proof of Work</a><a href="index.html#quote-twin">Fleet Quote Twin</a><a class="active" href="impact.html">Impact</a><a href="https://lonyoriconsulting-maker.github.io/lero-pilot-impact/pilot-manager.html">Pilot Manager</a><a class="cta" href="index.html#contact">Start a project</a></div></nav>
+<main>
+  <div class="mono" style="color:var(--accent);font-size:.78rem">EVIDENCE & HONESTY STANDARD</div>
+  <h1>Simulated vs. Measured Impact Ledger</h1>
+  <p style="color:var(--muted);max-width:740px">Every operational model starts as a simulation or baseline estimate before field telemetry confirms savings. Below, LERO Systems / Consulting separates <strong>measured</strong> engineering facts from <strong>simulated</strong> 3D digital twin outputs.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0 1.4rem">
+    <span><span class="badge b-measured">measured</span> Verified in production logs, CI tests, or live deployment</span>
+    <span><span class="badge b-estimated">estimated</span> Scoped baseline pending field log</span>
+    <span><span class="badge b-simulated">simulated</span> Modeled output from a 3D operational digital twin</span>
+  </div>
+  <div class="card"><h2>1. Shipped Engineering & Production Systems</h2><table><thead><tr><th>System</th><th>Claim / Metric</th><th>Status</th><th>Verification</th></tr></thead><tbody id="vBody"></tbody></table></div>
+  <div class="card"><h2>2. Operational 3D Digital Twins (Model Outputs)</h2><table><thead><tr><th>Digital Twin</th><th>Modeled Metric</th><th>Value</th><th>Status</th></tr></thead><tbody id="tBody"></tbody></table></div>
+</main>
+<footer>lerosystems.tz@gmail.com · WhatsApp +255 704 661 822 · © 2026 LERO Systems / Consulting · Arusha, Tanzania</footer>
+<script>
+const VERIFIED=[
+  {s:'Telematics Safety Engine',m:'Automated test suite & CI passing on every push (27 pytest tests)',st:'measured',u:'https://github.com CI'},
+  {s:'3D Operational Digital Twins',m:'Three browser-based operational twins live on GitHub Pages (Solar, Safari Camp, Greenhouse)',st:'measured',u:'index.html#work',l:'Live Twins'},
+  {s:'Fleet Quote Twin',m:'End-to-end offline quote generation & 429 LLM failover verified in CI',st:'measured',u:'https://github.com Repo'}
+];
+const TWINS=[
+  {t:'Arusha 45 kW Solar Microgrid',m:'Live tracker array output & system health (model run)',v:'to be added',st:'simulated',u:'https://github.io'},
+  {t:'Off-Grid Safari Camp & Fleet Twin',m:'Monthly diesel reduction & CO2 avoided (model run)',v:'to be added',st:'simulated',u:'https://github.io'},
+  {t:'Meru Smart Greenhouse & Drip Twin',m:'Water saved & yield gain vs. manual irrigation (model run)',v:'to be added',st:'simulated',u:'https://github.io'}
+];
+vBody.innerHTML=VERIFIED.map(r=>`<tr><td><strong>${r.s}</strong></td><td>${r.m}</td><td><span class="badge b-${r.st}">${r.st}</span></td><td><a class="link mono" href="${r.u}">${r.l}</a></td></tr>`).join('');
+tBody.innerHTML=TWINS.map(r=>`<tr><td><a class="link" href="${r.u}"><strong>${r.t}</strong></a></td><td>${r.m}</td><td class="mono">${r.v}</td><td><span class="badge b-${r.st}">${r.st}</span></td></tr>`).join('');
+</script></body></html>
