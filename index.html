@@ -209,8 +209,158 @@
     .nav-links{display:none;}
     .hero-headline{font-size:1.7rem;}
   }
+
+
+:root {
+  --bg-obsidian: #080C14;
+  --card-surface: #0F172A;
+  --gold-sovereign: #D4AF37;
+  --cyan-electric: #38BDF8;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(212, 175, 55, 0.25);
+  --border-cyan: rgba(56, 189, 248, 0.3);
+}
+
+body, html {
+  background-color: var(--bg-obsidian) !important;
+  color: var(--text-primary) !important;
+}
+
+/* 3-column equal-height Proof-of-Work grid */
+.work-grid, .portfolio-grid, .cards-grid, .grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 2rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1024px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.work-card, .card {
+  background-color: var(--card-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.work-card:hover, .card:hover {
+  transform: translateY(-4px) !important;
+  border-color: var(--gold-sovereign) !important;
+  box-shadow: 0 12px 30px -10px rgba(212, 175, 55, 0.2), 0 0 20px rgba(56, 189, 248, 0.1) !important;
+}
+
+/* Crisp high-contrast typography & spacing */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+  letter-spacing: -0.025em !important;
+}
+
+p, span, li, a {
+  color: var(--text-primary);
+}
+
+.text-muted, .subtitle, small {
+  color: var(--text-muted) !important;
+}
+
+/* Tech tag spacing */
+.tag, span.tag, .badge {
+  margin-right: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  display: inline-block !important;
+}
+
 </style>
-<style>.cta-actions .btn-primary{margin:0 !important;min-width:240px;justify-content:center;display:inline-flex;align-items:center;}@media(max-width:600px){.cta-actions{flex-direction:column;align-items:stretch;padding:0 12px;}.cta-actions .btn-primary{width:100%;}}</style><link rel="icon" type="image/png" href="lero-emblem-1024.png">
+<style>.cta-actions .btn-primary{margin:0 !important;min-width:240px;justify-content:center;display:inline-flex;align-items:center;}@media(max-width:600px){.cta-actions{flex-direction:column;align-items:stretch;padding:0 12px;}.cta-actions .btn-primary{width:100%;}}
+
+:root {
+  --bg-obsidian: #080C14;
+  --card-surface: #0F172A;
+  --gold-sovereign: #D4AF37;
+  --cyan-electric: #38BDF8;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(212, 175, 55, 0.25);
+  --border-cyan: rgba(56, 189, 248, 0.3);
+}
+
+body, html {
+  background-color: var(--bg-obsidian) !important;
+  color: var(--text-primary) !important;
+}
+
+/* 3-column equal-height Proof-of-Work grid */
+.work-grid, .portfolio-grid, .cards-grid, .grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 2rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1024px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.work-card, .card {
+  background-color: var(--card-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.work-card:hover, .card:hover {
+  transform: translateY(-4px) !important;
+  border-color: var(--gold-sovereign) !important;
+  box-shadow: 0 12px 30px -10px rgba(212, 175, 55, 0.2), 0 0 20px rgba(56, 189, 248, 0.1) !important;
+}
+
+/* Crisp high-contrast typography & spacing */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+  letter-spacing: -0.025em !important;
+}
+
+p, span, li, a {
+  color: var(--text-primary);
+}
+
+.text-muted, .subtitle, small {
+  color: var(--text-muted) !important;
+}
+
+/* Tech tag spacing */
+.tag, span.tag, .badge {
+  margin-right: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  display: inline-block !important;
+}
+
+</style><link rel="icon" type="image/png" href="lero-emblem-1024.png">
 
 <style>
 /* LERO 2027 Principal Architect Standards */
@@ -241,6 +391,81 @@
     font-size: 0.8rem;
     letter-spacing: 0.05em;
 }
+
+
+:root {
+  --bg-obsidian: #080C14;
+  --card-surface: #0F172A;
+  --gold-sovereign: #D4AF37;
+  --cyan-electric: #38BDF8;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(212, 175, 55, 0.25);
+  --border-cyan: rgba(56, 189, 248, 0.3);
+}
+
+body, html {
+  background-color: var(--bg-obsidian) !important;
+  color: var(--text-primary) !important;
+}
+
+/* 3-column equal-height Proof-of-Work grid */
+.work-grid, .portfolio-grid, .cards-grid, .grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 2rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1024px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.work-card, .card {
+  background-color: var(--card-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.work-card:hover, .card:hover {
+  transform: translateY(-4px) !important;
+  border-color: var(--gold-sovereign) !important;
+  box-shadow: 0 12px 30px -10px rgba(212, 175, 55, 0.2), 0 0 20px rgba(56, 189, 248, 0.1) !important;
+}
+
+/* Crisp high-contrast typography & spacing */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+  letter-spacing: -0.025em !important;
+}
+
+p, span, li, a {
+  color: var(--text-primary);
+}
+
+.text-muted, .subtitle, small {
+  color: var(--text-muted) !important;
+}
+
+/* Tech tag spacing */
+.tag, span.tag, .badge {
+  margin-right: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  display: inline-block !important;
+}
+
 </style>
 
 </head>
@@ -304,20 +529,17 @@
     <p class="section-lead">LERO leads with the capabilities we can already show you working — the rest of the menu grows as each engagement does.</p>
     <div class="services-grid">
       <div class="service-card lead">
-        <span class="service-tag">LEADING</span>
-        <span class="service-icon">&lt;/&gt;</span>
+        <span class="service-tag">LEADING</span> <span class="service-icon">&lt;/&gt;</span>
         <h3>Software Development</h3>
         <p>Custom backend systems and APIs — Django/DRF, FastAPI — built for real operational use, not demos.</p>
       </div>
       <div class="service-card lead">
-        <span class="service-tag">LEADING</span>
-        <span class="service-icon">◫</span>
+        <span class="service-tag">LEADING</span> <span class="service-icon">◫</span>
         <h3>Data &amp; Analytics / Automation</h3>
         <p>Cloud-integrated data pipelines and workflow automation, from blob storage to scored, actionable output.</p>
       </div>
       <div class="service-card lead">
-        <span class="service-tag">LEADING</span>
-        <span class="service-icon">◈</span>
+        <span class="service-tag">LEADING</span> <span class="service-icon">◈</span>
         <h3>Spatial &amp; AI Digital Twins</h3>
         <p>Browser-based 3D operational command centers — combining procedural Blender geometry, live telemetry, and AI diagnostics.</p>
       </div>
@@ -355,16 +577,12 @@
 <div style="display:flex; flex-direction:column; gap:24px;">
         <div class="work-card">
             <div class="card-header">
-                <span class="card-num">08</span>
-                <span class="card-badge">Cloudflare Workers</span>
+                <span class="card-num">08</span> <span class="card-badge">Cloudflare Workers</span>
             </div>
             <h3>08 — NORTHERN CIRCUIT SAFARI ENGINE</h3>
             <p>4-Bucket DMC Quoting Architecture featuring Cruiser &amp; Ngorongoro Crater split, TANAPA/NCAA tariffs, seasonal single-room supplements, and WhatsApp checkout.</p>
             <div class="tech-tags">
-                <span>Cloudflare Workers</span>
-                <span>Vanilla JS</span>
-                <span>DMC Quoting</span>
-                <span>WhatsApp Checkout</span>
+                <span>Cloudflare Workers</span> <span>Vanilla JS</span> <span>DMC Quoting</span> <span>WhatsApp Checkout</span>
             </div>
             <div class="card-footer">
                 <a href="https://lero-safari-demo.lonyori-consulting.workers.dev" target="_blank" rel="noopener" class="card-link">Launch Safari Engine &rarr;</a>
@@ -373,16 +591,12 @@
 
         <div class="work-card">
             <div class="card-header">
-                <span class="card-num">09</span>
-                <span class="card-badge">Web Crypto &amp; AppSec</span>
+                <span class="card-num">09</span> <span class="card-badge">Web Crypto &amp; AppSec</span>
             </div>
             <h3>09 — CRYPTOGRAPHIC WIRE &amp; WEBHOOK SHIELD</h3>
             <p>LERO Muhuri: Zero-trust Web Crypto signature verification, tamper-evident webhook shielding, and immutable audit trails for high-stakes enterprise systems.</p>
             <div class="tech-tags">
-                <span>Web Crypto SHA-256</span>
-                <span>HMAC-SHA256</span>
-                <span>Cloudflare Edge</span>
-                <span>Zero-Trust DOM</span>
+                <span>Web Crypto SHA-256</span> <span>HMAC-SHA256</span> <span>Cloudflare Edge</span> <span>Zero-Trust DOM</span>
             </div>
             <div class="card-footer">
                 <a href="https://lero-muhuri.lonyori-consulting.workers.dev" target="_blank" rel="noopener" class="card-link">Launch Muhuri Shield &rarr;</a>
@@ -391,11 +605,11 @@
       </div>
 <div class="metrics-panel">
         <h4>At a glance</h4>
-        <div class="metric-row"><span class="metric-label">Core stack</span><span class="metric-value">Python · FastAPI · Cloudflare Edge · Three.js · Web Crypto / AppSec · AI Agents</span></div>
-        <div class="metric-row"><span class="metric-label">Focus region</span><span class="metric-value">East Africa</span></div>
-        <div class="metric-row"><span class="metric-label">Engagement model</span><span class="metric-value">Pilot · Fixed-scope · Grant &amp; Advisory</span></div>
-        <div class="metric-row"><span class="metric-label">Headquarters</span><span class="metric-value">Arusha, Tanzania</span></div>
-        <div class="metric-row"><span class="metric-label">Principal Architect</span><span class="metric-value">Lonyori Ole-Meiludie</span></div>
+        <div class="metric-row"><span class="metric-label">Core stack</span> <span class="metric-value">Python · FastAPI · Cloudflare Edge · Three.js · Web Crypto / AppSec · AI Agents</span></div>
+        <div class="metric-row"><span class="metric-label">Focus region</span> <span class="metric-value">East Africa</span></div>
+        <div class="metric-row"><span class="metric-label">Engagement model</span> <span class="metric-value">Pilot · Fixed-scope · Grant &amp; Advisory</span></div>
+        <div class="metric-row"><span class="metric-label">Headquarters</span> <span class="metric-value">Arusha, Tanzania</span></div>
+        <div class="metric-row"><span class="metric-label">Principal Architect</span> <span class="metric-value">Lonyori Ole-Meiludie</span></div>
       </div>
     </div>
   </div>
@@ -456,6 +670,81 @@
 #fleet-quote-twin .fqt-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;align-items:center;}
 #fleet-quote-twin .fqt-code{font-size:0.88rem;font-weight:600;color:var(--blue);}
 #fleet-quote-twin .fqt-code::after{content:" \2192";}
+
+
+:root {
+  --bg-obsidian: #080C14;
+  --card-surface: #0F172A;
+  --gold-sovereign: #D4AF37;
+  --cyan-electric: #38BDF8;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(212, 175, 55, 0.25);
+  --border-cyan: rgba(56, 189, 248, 0.3);
+}
+
+body, html {
+  background-color: var(--bg-obsidian) !important;
+  color: var(--text-primary) !important;
+}
+
+/* 3-column equal-height Proof-of-Work grid */
+.work-grid, .portfolio-grid, .cards-grid, .grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 2rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1024px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  .work-grid, .portfolio-grid, .cards-grid, .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.work-card, .card {
+  background-color: var(--card-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.work-card:hover, .card:hover {
+  transform: translateY(-4px) !important;
+  border-color: var(--gold-sovereign) !important;
+  box-shadow: 0 12px 30px -10px rgba(212, 175, 55, 0.2), 0 0 20px rgba(56, 189, 248, 0.1) !important;
+}
+
+/* Crisp high-contrast typography & spacing */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+  letter-spacing: -0.025em !important;
+}
+
+p, span, li, a {
+  color: var(--text-primary);
+}
+
+.text-muted, .subtitle, small {
+  color: var(--text-muted) !important;
+}
+
+/* Tech tag spacing */
+.tag, span.tag, .badge {
+  margin-right: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  display: inline-block !important;
+}
+
 </style>
 <section id="fleet-quote-twin">
   <div class="wrap">
